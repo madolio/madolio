@@ -4,7 +4,7 @@ Desenvolvedor Full Stack Júnior | Sistemas de Informação — UNIP | Cotia/SP
 
 Crio sites e sistemas sob medida na [madolio.](https://madolio.com.br) — de landing pages a sistemas completos em produção.
 
-## 🚀 Projetos
+##  Projetos
 
 - **[Tatame](https://github.com/madolio/tatame)** — sistema de gestão para academias de jiu-jitsu: frequência, graduação, CRM, estoque e financeiro. HTML/CSS/JS + Cloudflare Pages Functions + D1. Em produção: [tatame-2rx.pages.dev](https://tatame-2rx.pages.dev)
 - **[madolio.](https://madolio.com.br)** — site institucional da Madolio. Vite + React + TypeScript + Tailwind CSS, no ar em madolio.com.br (Cloudflare Workers).
